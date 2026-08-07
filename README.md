@@ -1,6 +1,6 @@
 # MAC Switcher for Windows
 
-A lightweight Windows utility for viewing network adapters and generating a locally administered random MAC address. The application provides a simple interactive terminal interface, a quick animated banner, and support for changing one adapter or all detected adapters.
+A lightweight Windows utility for viewing network adapters and generating a locally administered random MAC address.
 
 > Use only on devices and networks you own or are authorized to administer.
 
